@@ -1,0 +1,42 @@
+#etc-selection-translator-popup {
+  position: absolute;
+  z-index: 2147483647;
+  display: none;
+  width: min(340px, calc(100vw - 24px));
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.22);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+
+#etc-selection-translator-popup.etc-visible {
+  display: block;
+}
+
+#etc-selection-translator-popup .etc-title {
+  margin-bottom: 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+#etc-selection-translator-popup .etc-original {
+  max-height: 66px;
+  margin-bottom: 8px;
+  overflow: hidden;
+  color: #6b7280;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+#etc-selection-translator-popup .etc-result {
+  color: #111827;
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#2563eb"/>
+  <path d="M28 34h68v14H70v50H54V48H28z" fill="#fff" opacity=".94"/>
+  <text x="82" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#bfdbfe">中</text>
+</svg>
